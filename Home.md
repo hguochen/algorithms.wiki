@@ -1,0 +1,1 @@
+This document lists everything(almost!) you need to know on preparing for a career in software engineering.
