@@ -1,1 +1,0 @@
-This document lists all the data structures you need to learn.
